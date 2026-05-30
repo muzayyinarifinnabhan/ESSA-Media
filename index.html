@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESSA Media - Satu Media Banyak Karya</title>
+    <!-- Font Awesome dengan versi yang lebih stabil -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/jpg" href="assets/logo/essa med.jpg">
+    <link rel="shortcut icon" type="image/jpg" href="assets/logo/essa med.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contact Bar - Diubah menjadi Social Media Bar -->
+    <div class="contact-bar">
+        <a href="https://www.instagram.com/essa.media" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+        <a href="https://youtu.be/RKDdhBSYh1M?si=wpakZOwa8hBlbhW3" target="_blank"><i class="fab fa-youtube"></i> YouTube</a>
+        <a href="https://tiktok.com/@essa.media" target="_blank"><i class="fab fa-tiktok"></i> TikTok</a>
+    </div>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+                <!-- Logo Image -->
+                <img src="assets/logo/essa med.jpg" alt="ESSA Media Logo" class="logo-img">
+                <div class="brand-text">
+                    <h1>ESSA Media</h1>
+                    <p>Satu Media Banyak Karya With ESSA Media</p>
+                </div>
+            </div>
+            <button class="theme-toggle" id="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+    <!-- Navbar -->
+    <nav>
+        <div class="navbar-container">
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active" id="home-link"><i class="fas fa-home"></i> Home</a>
+                </li>
+                <li class="nav-item dropdown" id="profile-dropdown">
+                    <a href="#" class="nav-link" id="profile-link"><i class="fas fa-user-circle"></i> Profil <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#" id="about-link"><i class="fas fa-info-circle"></i> Tentang ESSA</a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" id="gallery-link"><i class="fas fa-images"></i> Galeri</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" id="info-link"><i class="fas fa-envelope"></i> Kontak</a>
+                </li>
+            </ul>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Cari video..." id="search-input">
+                <button class="search-btn" id="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Slider -->
+    <div class="slider-container">
+        <div class="slider" id="slider">
+            <div class="slide" style="background-image: url('assets/slider/gedungsmkn1.jpg');">
+                <div class="slide-content">
+                    <h2>ESSA Media</h2>
+                    <p>Merupakan Ekstrakurikuler SMK Negeri 1 Jakarta</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('assets/slider/tim essa.jpeg');">
+                <div class="slide-content">
+                    <h2>Satu Media Banyak Karya With ESSA Media</h2>
+                    <p>Berbagai divisi dengan beragam karya yang menginspirasi dan memberikan dampak positif</p>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('assets/slider/Logo-02.png');">
+                <div class="slide-content">
+                    <h2>Bergabunglah Bersama Kami</h2>
+                    <p>Jadilah bagian dari ESSA Media dan wujudkan karya terbaikmu bersama tim yang solid</p>
+                </div>
+            </div>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </div>
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Home Section -->
+        <div class="content-section active" id="home-section">
+            <h2 class="section-title">Karya Video ESSA Media</h2>
+            
+            <!-- Filter -->
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">Semua Divisi</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+                <button class="filter-btn" data-filter="talent">Talent</button>
+                <button class="filter-btn" data-filter="operator">Operator</button>
+                <button class="filter-btn" data-filter="webdev">Web Dev</button>
+                <button class="filter-btn" data-filter="content">Content Creator</button>
+                <button class="filter-btn" data-filter="editor">Editor</button>
+            </div>
+            
+            <!-- Video Grid -->
+            <div class="video-grid" id="video-grid">
+                <!-- Video Card 1 -->
+                <div class="video-card" data-division="design" data-video="assets/videos/design/video1.mp4">
+                    <div class="video-thumbnail">
+                        <img src="assets/images/thumbnails/video1.jpg" alt="Jelajahi Keindahan Alam Indonesia">
+                        <span class="video-duration">05:42</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Jelajahi Keindahan Alam Indonesia</h3>
+                        <div class="video-meta">
+                            <span>By: Ahmad Fauzi</span>
+                            <span>12 Mei 2023</span>
+                        </div>
+                        <span class="video-division">Design</span>
+                        <p class="video-description">Video dokumenter perjalanan menjelajahi keindahan alam Indonesia dari Sabang hingga Merauke.</p>
+                    </div>
+                </div>
+                
+                <!-- Video Card 2 -->
+                <div class="video-card" data-division="talent" data-video="assets/videos/talent/video2.mp4">
+                    <div class="video-thumbnail">
+                        <img src="assets/images/thumbnails/video2.jpg" alt="Teknik Fotografi Portrait">
+                        <span class="video-duration">03:21</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Teknik Fotografi Portrait</h3>
+                        <div class="video-meta">
+                            <span>By: Siti Nurhaliza</span>
+                            <span>8 Mei 2023</span>
+                        </div>
+                        <span class="video-division">Talent</span>
+                        <p class="video-description">Tutorial lengkap teknik fotografi portrait untuk pemula hingga profesional.</p>
+                    </div>
+                </div>
+                
+                <!-- Video Card 3 -->
+                <div class="video-card" data-division="webdev" data-video="assets/videos/webdev/video3.mp4">
+                    <div class="video-thumbnail">
+                        <img src="assets/images/thumbnails/video3.jpg" alt="Desain Logo Kreatif dengan Adobe Illustrator">
+                        <span class="video-duration">07:15</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Desain Logo Kreatif dengan Adobe Illustrator</h3>
+                        <div class="video-meta">
+                            <span>By: Budi Santoso</span>
+                            <span>5 Mei 2023</span>
+                        </div>
+                        <span class="video-division">Web Dev</span>
+                        <p class="video-description">Panduan langkah demi langkah membuat desain logo yang menarik dan profesional.</p>
+                    </div>
+                </div>
+                
+                <!-- Video Card 4 -->
+                <div class="video-card" data-division="content" data-video="assets/videos/content/video4.mp4">
+                    <div class="video-thumbnail">
+                        <img src="assets/images/thumbnails/video4.jpg" alt="Animasi 2D dengan After Effects">
+                        <span class="video-duration">04:58</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Animasi 2D dengan After Effects</h3>
+                        <div class="video-meta">
+                            <span>By: Rina Wijaya</span>
+                            <span>1 Mei 2023</span>
+                        </div>
+                        <span class="video-division">Content Creator</span>
+                        <p class="video-description">Tutorial membuat animasi 2D sederhana namun menarik menggunakan Adobe After Effects.</p>
+                    </div>
+                </div>
+                
+                <!-- Video Card 5 -->
+                <div class="video-card" data-division="operator" data-video="assets/videos/operator/video5.mp4">
+                    <div class="video-thumbnail">
+                        <img src="assets/images/thumbnails/video5.jpg" alt="Teknik Lighting untuk Video">
+                        <span class="video-duration">06:33</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Teknik Lighting untuk Video</h3>
+                        <div class="video-meta">
+                            <span>By: Dedi Kurniawan</span>
+                            <span>28 April 2023</span>
+                        </div>
+                        <span class="video-division">Operator</span>
+                        <p class="video-description">Panduan lengkap teknik pencahayaan untuk menghasilkan video berkualitas tinggi.</p>
+                    </div>
+                </div>
+                
+                <!-- Video Card 6 -->
+                <div class="video-card" data-division="editor" data-video="assets/videos/editor/video6.mp4">
+                    <div class="video-thumbnail">
+                        <img src="assets/images/thumbnails/video6.jpg" alt="Fotografi Landscape Sunset">
+                        <span class="video-duration">08:12</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Fotografi Landscape Sunset</h3>
+                        <div class="video-meta">
+                            <span>By: Maya Putri</span>
+                            <span>25 April 2023</span>
+                        </div>
+                        <span class="video-division">Editor</span>
+                        <p class="video-description">Tips dan trik mengabadikan momen sunset yang spektakuler dengan kamera DSLR.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tombol Selengkapnya untuk Video -->
+            <div class="more-videos-container">
+                <a href="#" class="more-videos-btn" id="more-videos-btn">Selengkapnya</a>
+            </div>
+        </div>
+        <!-- About Section -->
+        <div class="content-section" id="about-section">
+            <h2 class="section-title">Tentang ESSA Media</h2>
+            
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="assets/slider/tim essa.jpeg" alt="ESSA Media Team">
+                </div>
+                <div class="about-content">
+                    <h3>Sejarah ESSA Media</h3>
+                    <p>ESSA Media didirikan pada tahun 2015 oleh sekelompok mahasiswa yang memiliki passion di bidang media. Dimulai dari sebuah komunitas kecil, ESSA Media telah berkembang menjadi ekstrakurikuler yang diakui di kampus dan telah menghasilkan berbagai karya yang membanggakan.</p>
+                    <p>Dengan semangat "Satu Media Banyak Karya", ESSA Media terus berinovasi dan mengembangkan bakat anggotanya di berbagai bidang media, mulai dari videografi, fotografi, desain grafis, hingga animasi.</p>
+                    <p>Hingga saat ini, ESSA Media telah memiliki lebih dari 100 anggota aktif yang terbagi dalam 6 divisi utama, dan telah menghasilkan ratusan karya yang telah dipublikasikan melalui berbagai platform media.</p>
+                </div>
+            </div>
+            
+            <div class="vision-mission">
+                <h3>Visi &amp; Misi</h3>
+                <div class="vision-mission-grid">
+                    <div class="vision">
+                        <h4>Visi</h4>
+                        <p>Menjadi wadah kreativitas dan inovasi terdepan di bidang media yang menghasilkan karya-karya bermutu dan memberikan dampak positif bagi masyarakat.</p>
+                    </div>
+                    <div class="mission">
+                        <h4>Misi</h4>
+                        <p>1. Mengembangkan bakat dan minat anggota di bidang media melalui pelatihan dan workshop.</p>
+                        <p>2. Menghasilkan karya-karya kreatif yang inspiratif dan edukatif.</p>
+                        <p>3. Membangun jejaring dengan komunitas media lainnya.</p>
+                        <p>4. Menyebarkan pengetahuan tentang media kepada masyarakat luas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Gallery Section -->
+        <div class="content-section" id="gallery-section">
+            <h2 class="section-title">Galeri Karya ESSA Media</h2>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/images/gallery/gallery1.jpg" alt="Gallery 1">
+                    <div class="gallery-overlay">
+                        <h4>Documentary Film</h4>
+                        <p>Perjalanan ke Pulau Komodo</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery/gallery2.jpg" alt="Gallery 2">
+                    <div class="gallery-overlay">
+                        <h4>Photo Exhibition</h4>
+                        <p>Potret Kehidupan Urban</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery/gallery3.jpg" alt="Gallery 3">
+                    <div class="gallery-overlay">
+                        <h4>Graphic Design</h4>
+                        <p>Brand Identity Startup</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery/gallery4.jpg" alt="Gallery 4">
+                    <div class="gallery-overlay">
+                        <h4>Animation</h4>
+                        <p>Short Film "The Journey"</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery/gallery5.jpg" alt="Gallery 5">
+                    <div class="gallery-overlay">
+                        <h4>Music Video</h4>
+                        <p>Local Band Collaboration</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/gallery/gallery6.jpg" alt="Gallery 6">
+                    <div class="gallery-overlay">
+                        <h4>Event Coverage</h4>
+                        <p>Festival Film Lokal</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tombol Selengkapnya untuk Gallery -->
+            <div class="more-gallery-container">
+                <a href="#" class="more-gallery-btn" id="more-gallery-btn">Selengkapnya</a>
+            </div>
+        </div>
+        <!-- Info Section - Mengganti Contact Section -->
+        <div class="content-section" id="info-section">
+            <h2 class="section-title">Informasi ESSA Media</h2>
+            
+            <div class="info-container">
+                <!-- Sosial Media Card -->
+                <div class="info-card">
+                    <h3><i class="fas fa-share-alt"></i> Sosial Media</h3>
+                    <p>Ikuti kami di berbagai platform sosial media untuk mendapatkan update terbaru tentang karya dan kegiatan ESSA Media.</p>
+                    
+                    <div class="social-links-large">
+                        <a href="https://www.instagram.com/essa.media" target="_blank">
+                            <i class="fab fa-instagram"></i> Instagram
+                        </a>
+                        <a href="https://youtu.be/RKDdhBSYh1M?si=wpakZOwa8hBlbhW3" target="_blank">
+                            <i class="fab fa-youtube"></i> YouTube
+                        </a>
+                        <a href="https://tiktok.com/@essa.media" target="_blank">
+                            <i class="fab fa-tiktok"></i> TikTok
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Lokasi dan Jam Operasional Card -->
+                <div class="info-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> Lokasi &amp; Jam Operasional</h3>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="info-item-content">
+                            <h4>Alamat</h4>
+                            <p>Jl. Budi Utomo No.7, Ps. Baru, Kecamatan Sawah Besar, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10710</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div class="info-item-content">
+                            <h4>Telepon</h4>
+                            <p>+62 123 4567 8910</p>
+                            <p>+62 812 3456 7890</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div class="info-item-content">
+                            <h4>Email</h4>
+                            <p>info@essamedia.com</p>
+                            <p>essa.media@example.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="operating-hours">
+                        <h4>Jam Operasional</h4>
+                        <div class="day-item">
+                            <span class="day-name">Senin</span>
+                            <span class="day-time">15:15 - 17:00</span>
+                        </div>
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.7261244050273!2d106.83440207498995!3d-6.16741789381987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5c894859df1%3A0x7107711c2d6b0651!2sSMK%20Negeri%201%20Jakarta!5e0!3m2!1sid!2sid!4v1757246570729!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Video Player -->
+        <div class="video-player-container" id="video-player-container">
+            <div class="video-player-header">
+                <button class="back-btn" id="back-btn">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <h2 class="video-player-title" id="video-player-title">Video Title</h2>
+            </div>
+            <div class="video-player-wrapper">
+                <video class="video-player" id="video-player">
+                    <source src="#" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="custom-controls">
+                    <button class="control-btn" id="play-pause-btn">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <div class="progress-container" id="progress-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                    <div class="volume-container">
+                        <button class="control-btn" id="volume-btn">
+                            <i class="fas fa-volume-up"></i>
+                        </button>
+                        <input type="range" class="volume-slider" id="volume-slider" min="0" max="1" step="0.1" value="1">
+                    </div>
+                    <button class="control-btn" id="fullscreen-btn">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="video-details">
+                <h2 class="video-details-title" id="video-details-title">Video Title</h2>
+                <div class="video-details-meta">
+                    <span id="video-details-creator">By: Creator Name</span>
+                    <span id="video-details-date">Date</span>
+                    <span class="video-division" id="video-details-division">Division</span>
+                </div>
+                <p class="video-details-description" id="video-details-description">
+                    Video description goes here...
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Tentang ESSA Media</h3>
+                <p>ESSA Media adalah ekstrakurikuler yang fokus pada pengembangan bakat di bidang media. Kami percaya bahwa setiap orang memiliki potensi kreatif yang dapat dikembangkan.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/essa.media"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtu.be/RKDdhBSYh1M?si=wpakZOwa8hBlbhW3"><i class="fab fa-youtube"></i></a>
+                    <a href="https://tiktok.com/@essa.media"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Divisi</h3>
+                <a href="#" class="division-link" data-division="design">Design</a>
+                <a href="#" class="division-link" data-division="talent">Talent</a>
+                <a href="#" class="division-link" data-division="operator">Operator</a>
+                <a href="#" class="division-link" data-division="webdev">Web Dev</a>
+                <a href="#" class="division-link" data-division="content">Content Creator</a>
+                <a href="#" class="division-link" data-division="editor">Editor</a>
+            </div>
+            <div class="footer-column">
+                <h3>Link Cepat</h3>
+                <a href="#" id="footer-home-link">Beranda</a>
+                <a href="#" id="footer-about-link">Tentang Kami</a>
+                <a href="#" id="footer-gallery-link">Galeri</a>
+                <a href="#" id="footer-info-link">Informasi</a>
+            </div>
+            <div class="footer-column">
+                <h3>Kontak Kami</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Jl. Budi Utomo No.7, Ps. Baru, Kecamatan Sawah Besar, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10710</p>
+                <p><i class="fas fa-phone"></i> +62 123 4567 8910</p>
+                <p><i class="fas fa-envelope"></i> essa.media@example.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 ESSA Media. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
